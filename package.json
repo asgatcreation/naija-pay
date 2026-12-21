@@ -40,9 +40,9 @@
     "sandbox": "npm run sandbox:paystack && npm run sandbox:paystack:python && npm run sandbox:flutterwave && npm run sandbox:monnify && npm run sandbox:fincra"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
     "tsup": "^9.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
